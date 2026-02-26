@@ -1,0 +1,59 @@
+cat > fetish-events.ics <<'EOF'
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ICS Master Fetish Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fetish Events Europe
+X-WR-TIMEZONE:Europe/Berlin
+
+BEGIN:VEVENT
+UID:newaction-berlin-weekly@fetishcalendar
+DTSTAMP:20260226T200000Z
+DTSTART;TZID=Europe/Berlin:20260306T220000
+DTEND;TZID=Europe/Berlin:20260307T040000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:New Action Berlin - Fetish Night
+LOCATION:Berlin, Germany
+DESCRIPTION:Entry approx 10 EUR cash only.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:dirtydicks-amsterdam-weekly@fetishcalendar
+DTSTAMP:20260226T200000Z
+DTSTART;TZID=Europe/Amsterdam:20260307T220000
+DTEND;TZID=Europe/Amsterdam:20260308T050000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Dirty Dicks - Fetish / Piss Friendly Night
+LOCATION:Amsterdam, Netherlands
+DESCRIPTION:Check agenda for themed nights.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:sweatbox-soho-weekly@fetishcalendar
+DTSTAMP:20260226T200000Z
+DTSTART;TZID=Europe/London:20260305T120000
+DTEND;TZID=Europe/London:20260305T230000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA,SU
+SUMMARY:Sweatbox Soho - Daily Open
+LOCATION:London, United Kingdom
+DESCRIPTION:Daily opening. Check for piss / special themed events.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:dragon-hamburg-weekly@fetishcalendar
+DTSTAMP:20260226T200000Z
+DTSTART;TZID=Europe/Berlin:20260304T150000
+DTEND;TZID=Europe/Berlin:20260304T230000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Dragon Sauna - Themed Day
+LOCATION:Hamburg, Germany
+DESCRIPTION:Check programme page for piss events.
+END:VEVENT
+
+END:VCALENDAR
+EOF
+
+git add fetish-events.ics
+git commit -m "Add master ICS calendar"
+git push
